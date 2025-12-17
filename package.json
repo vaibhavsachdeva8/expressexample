@@ -1,0 +1,17 @@
+{
+  "name": "api-demo",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.10",
+    "prisma": "^6.8.2"
+  }
+}
